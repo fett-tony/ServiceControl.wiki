@@ -1,6 +1,6 @@
 Welcome to the ServiceControl wiki!
 
-*# Ncurse libs**
+*# Ncurse libs*
 
 - cursesapp.h
 - ncurses.h
@@ -9,10 +9,12 @@ Welcome to the ServiceControl wiki!
 - panel.h
 - unctrl.h
 
-*# Systemd libs**
+*# Systemd libs*
 
 - systemd/sd-bus-vtable.h
 - systemd/sd-bus.h
+
+*# System libs*
 
 - csignal
 - iostream
