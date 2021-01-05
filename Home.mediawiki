@@ -15,51 +15,6 @@ That is the clock jump of my development and also consists of parts of this prel
 
 <span class="plainlinks">[https://github.com/linuxenko/chkservice]</span>
 
-{|
-|Ncurse libs||Systemd libs||mehr
-|-
-|Brot||Kuchen||mehr
-|-
-|Butter||Eis<br />creme||und<br />mehr
-|}
-
-
-
-- cursesapp.h
-- ncurses.h
-- menu.h
-- form.h
-- panel.h
-- unctrl.h
-
-*# *
-
-- systemd/sd-bus-vtable.h
-- systemd/sd-bus.h
-
-*# System libs*
-
-- csignal
-- iostream
-- sstream
-- cstring
-- cstdio
-- unistd.h
-- cmath
-- fstream
-- vector
-- thread
-- term.h
-- set
-- cassert
-- algorithm
-- iomanip
-- sys/wait.h
-- stdarg.h
-- locale.h
-- yaml-cpp/yaml.h
-- stdnoreturn.h
-
 this Application is created with Qt creator with edition 6.0
 
 at first you musst deactivate shadow-build!
