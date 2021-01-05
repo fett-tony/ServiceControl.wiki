@@ -1,26 +1,29 @@
-Welcome to the ServiceControl wiki!
+<h1>Welcome to the ServiceControl wiki!</h1>
 
 chkservice can be installed on Ubuntu with:
 
-=apt install chkservice=
+apt install chkservice
 
 <img src="https://db3pap005files.storage.live.com/y4mjGd-yuXa-S5Jq39-HKx0zsGyoiRvpHGV-KhLqMPKEyZF5O4mRCPVtpBEHIBJwBE3_PaXVtgp2ybGgDT8OhvGD29ue5Rmz29jNf0WG6FugNtDo6ODrfpQjF94KNNamsQRT3DuoCzPa5vi-Ax3F0325lXdgfAvdsoVsJp885BAV8901gNVHqConQA4olVy7lgC?width=814&height=577&cropmode=none" alt="meldung">
 
 
 That is the clock jump of my development and also consists of parts of this preliminary work.
 
-[[https://github.com/caparisotto/chkservices][https://github.com/caparisotto/chkservices]]
+<span class="plainlinks">[https://github.com/caparisotto/chkservices]</span>
 
-[[https://github.com/hflautert/chkservices][https://github.com/hflautert/chkservices]]
+<span class="plainlinks">[https://github.com/hflautert/chkservices]</span>
+
+<span class="plainlinks">[https://github.com/linuxenko/chkservice]</span>
+
+{|
+|Ncurse libs||Systemd libs||mehr
+|-
+|Brot||Kuchen||mehr
+|-
+|Butter||Eis<br />creme||und<br />mehr
+|}
 
 
-
-
-
-[[https://github.com/linuxenko/chkservice][https://github.com/linuxenko/chkservice]]
-
-
-*# Ncurse libs*
 
 - cursesapp.h
 - ncurses.h
@@ -29,7 +32,7 @@ That is the clock jump of my development and also consists of parts of this prel
 - panel.h
 - unctrl.h
 
-*# Systemd libs*
+*# *
 
 - systemd/sd-bus-vtable.h
 - systemd/sd-bus.h
