@@ -4,6 +4,8 @@ chkservice can be installed on Ubuntu with:
 
 =apt install chkservice=
 
+[[https://drive.google.com/file/d/1aWoBUz75Q9V3onMqyQyIDYvu4fMDbRUj/view?usp=sharing]]
+
 That is the clock jump of my development and also consists of parts of this preliminary work.
 
 [[https://github.com/caparisotto/chkservices][https://github.com/caparisotto/chkservices]]
