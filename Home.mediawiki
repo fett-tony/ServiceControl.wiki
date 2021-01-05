@@ -44,3 +44,9 @@ this Application is created with Qt creator with edition 6.0
 
 at first you musst deactivate shadow-build!
 
+
+
+
+<img src="https://db3pap005files.storage.live.com/y4mjGd-yuXa-S5Jq39-HKx0zsGyoiRvpHGV-KhLqMPKEyZF5O4mRCPVtpBEHIBJwBE3_PaXVtgp2ybGgDT8OhvGD29ue5Rmz29jNf0WG6FugNtDo6ODrfpQjF94KNNamsQRT3DuoCzPa5vi-Ax3F0325lXdgfAvdsoVsJp885BAV8901gNVHqConQA4olVy7lgC?width=814&height=577&cropmode=none" alt="meldung">
+
+
