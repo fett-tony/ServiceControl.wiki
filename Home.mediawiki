@@ -4,13 +4,18 @@ chkservice can be installed on Ubuntu with:
 
 =apt install chkservice=
 
-[[https://drive.google.com/file/d/1aWoBUz75Q9V3onMqyQyIDYvu4fMDbRUj/view?usp=sharing]]
+<img src="https://db3pap005files.storage.live.com/y4mjGd-yuXa-S5Jq39-HKx0zsGyoiRvpHGV-KhLqMPKEyZF5O4mRCPVtpBEHIBJwBE3_PaXVtgp2ybGgDT8OhvGD29ue5Rmz29jNf0WG6FugNtDo6ODrfpQjF94KNNamsQRT3DuoCzPa5vi-Ax3F0325lXdgfAvdsoVsJp885BAV8901gNVHqConQA4olVy7lgC?width=814&height=577&cropmode=none" alt="meldung">
+
 
 That is the clock jump of my development and also consists of parts of this preliminary work.
 
 [[https://github.com/caparisotto/chkservices][https://github.com/caparisotto/chkservices]]
 
 [[https://github.com/hflautert/chkservices][https://github.com/hflautert/chkservices]]
+
+
+
+
 
 [[https://github.com/linuxenko/chkservice][https://github.com/linuxenko/chkservice]]
 
@@ -55,8 +60,4 @@ That is the clock jump of my development and also consists of parts of this prel
 this Application is created with Qt creator with edition 6.0
 
 at first you musst deactivate shadow-build!
-
-
-
-
 
