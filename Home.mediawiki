@@ -1,5 +1,7 @@
 <h1>Welcome to the ServiceControl wiki!</h1>
 
+The app was created with Qt Creator 6.0 under Ubuntu 20.04 kernel 5.4.0-59.
+
 chkservice can be installed on Ubuntu with:
 
 <source lang=bash>apt install chkservice</source>
