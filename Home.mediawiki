@@ -45,8 +45,12 @@ this Application is created with Qt creator with edition 6.0
 at first you musst deactivate shadow-build!
 
 
-<gallery>
+
+
 <img src="https://db3pap005files.storage.live.com/y4mjGd-yuXa-S5Jq39-HKx0zsGyoiRvpHGV-KhLqMPKEyZF5O4mRCPVtpBEHIBJwBE3_PaXVtgp2ybGgDT8OhvGD29ue5Rmz29jNf0WG6FugNtDo6ODrfpQjF94KNNamsQRT3DuoCzPa5vi-Ax3F0325lXdgfAvdsoVsJp885BAV8901gNVHqConQA4olVy7lgC?width=814&height=577&cropmode=none" alt="meldung">
+
 <img src="https://db3pap005files.storage.live.com/y4mL_j9pSnSS7392ZXUuMjvtnrGsnawjihuI_CR-uvGotzVXZOPzDV4qF1ZKdfctdqV13Ea4odp6uoF_ThedqenYxAVNYOMnO2l8MZvNVIj47Hb2bpu_O_ECSbWEJYKA6QH7Frfc4f5VjOY6N2RtnDW1_pkYKUtm1hYXTiNhxbghaCAEcwHTa-pT2PtQQLjxL2q?width=814&height=577&cropmode=none" alt="meldung">
+
 <img src="https://db3pap005files.storage.live.com/y4mWHfW38O4kGX1odkmAVoaJaNJCEibnzPCs_-CZlvWjLr7PsnD08KyoJpeXLFYDwe4TMw-ZMGXprKH8dSBvtjbN-GGY_a-NI2aFYCt3eedFRZOBWrjy37mMuXQFYL2NNYlU8dJ-jSSeIQUALMrQvXrX3m9ZVnKHzWX_T4jFXiIReWKj0rXjpeXGP7FuW29Xi7m?width=735&height=439&cropmode=none" alt="meldung">
-</gallery>
+
+
