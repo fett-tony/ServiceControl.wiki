@@ -2,10 +2,34 @@
 
 chkservice can be installed on Ubuntu with:
 
-apt install chkservice
-
+<source lang=bash>apt install chkservice</source>
 
 <img src="https://db3pap005files.storage.live.com/y4mjGd-yuXa-S5Jq39-HKx0zsGyoiRvpHGV-KhLqMPKEyZF5O4mRCPVtpBEHIBJwBE3_PaXVtgp2ybGgDT8OhvGD29ue5Rmz29jNf0WG6FugNtDo6ODrfpQjF94KNNamsQRT3DuoCzPa5vi-Ax3F0325lXdgfAvdsoVsJp885BAV8901gNVHqConQA4olVy7lgC?width=814&height=577&cropmode=none" alt="meldung">
+
+<table>
+<thead><tr><th>Ncurse libs</th><th>Systemd libs</th><th>Linux libs</th></tr></thead>
+<tbody>
+<tr><td>cursesapp.h</td><td>systemd/sd-bus-vtable.h</td><td>unistd.h</td></tr>
+<tr><td>ncurses.h</td><td>systemd/sd-bus.h</td><td>cstdio</td></tr>
+<tr><td>menu.h</td><td></td><td>cstring</td></tr>
+<tr><td>form.h</td><td></td><td>sstream</td></tr>
+<tr><td>panel.h</td><td></td><td>iostream</td></tr>
+<tr><td>unctrl.h</td><td></td><td>csignal</td></tr>
+<tr><td>term.h</td><td></td><td>cmath</td></tr>
+<tr><td></td><td></td><td>fstream</td></tr>
+<tr><td></td><td></td><td>vector</td></tr>
+<tr><td></td><td></td><td>thread</td></tr>
+<tr><td></td><td></td><td>set</td></tr>
+<tr><td></td><td></td><td>cassert</td></tr>
+<tr><td></td><td></td><td>algorithm</td></tr>
+<tr><td></td><td></td><td>iomanip</td></tr>
+<tr><td></td><td></td><td>sys/wait.h</td></tr>
+<tr><td></td><td></td><td>stdarg.h</td></tr>
+<tr><td></td><td></td><td>locale.h</td></tr>
+<tr><td></td><td></td><td>yaml-cpp/yaml.h</td></tr>
+<tr><td></td><td></td><td>stdnoreturn.h</td></tr>
+</tbody>
+</table>
 
 
 That is the clock jump of my development and also consists of parts of this preliminary work.
