@@ -6,7 +6,7 @@ chkservice can be installed on Ubuntu with:
 
 <source lang=bash>apt install chkservice</source>
 
-<img src="https://db3pap005files.storage.live.com/y4mEkgq8hC-9teG3Q2org4liwWadQXyd7SiLRcyyAfw6xiCA-kbCMpsj3i4U3TWTSyMhkz5cO7QkLKSYiBUZUF52gzBmY95Ve5RAJG-wIWdAV9q9v-YWlJ1VwSSQA4382Lp9G2qhmOOZDtRyLLvoYasmjNhFj19x1hDzJouiFW8oOTEF4VA2ABQRpaKbg6q3HpL?width=814&height=577&cropmode=none" alt="meldung">
+<img src="https://github.com/fett-tony/ServiceControl/blob/main/Screenshot/ServiceControll-v1.0.2.png" alt="meldung">
 
 
 <table>
